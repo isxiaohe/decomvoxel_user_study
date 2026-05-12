@@ -9,7 +9,7 @@
   "questions": [
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",
@@ -65,7 +65,7 @@
     },
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",
@@ -121,7 +121,7 @@
     },
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",
@@ -177,7 +177,7 @@
     },
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",
@@ -233,7 +233,7 @@
     },
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",
@@ -289,7 +289,7 @@
     },
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",
@@ -345,7 +345,7 @@
     },
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",
@@ -401,7 +401,7 @@
     },
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",
@@ -457,7 +457,7 @@
     },
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",
@@ -513,7 +513,7 @@
     },
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",
@@ -569,7 +569,7 @@
     },
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",
@@ -625,7 +625,7 @@
     },
     {
       "type": "matrix",
-      "label": "full scene",
+      "label": "场景",
       "media": [
         {
           "type": "video",

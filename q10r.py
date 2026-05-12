@@ -284,7 +284,7 @@ def study():
         object_qs = object_data['questions']
 
         n_scene = min(5, len(scene_qs))
-        n_objects = min(15, len(object_qs) // 2)  # each object = geo+color pair
+        n_objects = min(10, len(object_qs) // 2)  # each object = geo+color pair
 
         sampled_scene_indices = random.sample(range(len(scene_qs)), n_scene)
         sampled_object_indices = random.sample(range(len(object_qs) // 2), n_objects)
