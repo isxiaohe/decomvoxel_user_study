@@ -5,8 +5,9 @@ from functools import wraps
 import json
 import os
 import errno
+import random
 
-from flask import abort, Blueprint, render_template, request, Response
+from flask import abort, Blueprint, render_template, request, Response, session, url_for
 from flask import current_app as app
 
 
@@ -249,3 +250,241 @@ def results(slug):
     return render_template("results.html",
                            questionnaire=data,
                            submissions=submissions)
+
+
+def _extract_method_mapping(question):
+    """Extract method mapping from media sources: label letter -> method name."""
+    mapping = {}
+    for i, m in enumerate(question.get('media', [])[1:]):  # skip GT (first item)
+        label = chr(ord('A') + i)
+        source = m.get('source', '')
+        parts = source.split('/')
+        if len(parts) > 2:
+            mapping[label] = parts[2]
+    return mapping
+
+
+@q10r.route('/study', methods=['GET', 'POST'])
+def study():
+    if request.method == 'GET':
+        scene_data = _get_questionnaire_data('user_study')
+        object_data = _get_questionnaire_data('object_study')
+
+        scene_qs = scene_data['questions']
+        object_qs = object_data['questions']
+
+        n_scene = min(5, len(scene_qs))
+        n_objects = min(15, len(object_qs) // 2)  # each object = geo+color pair
+
+        sampled_scene_indices = random.sample(range(len(scene_qs)), n_scene)
+        sampled_object_indices = random.sample(range(n_objects), n_objects)
+
+        selection = []
+        questions = []
+        for idx in sampled_scene_indices:
+            selection.append({'source': 'user_study', 'original_index': idx})
+            questions.append(deepcopy(scene_qs[idx]))
+        for obj_idx in sampled_object_indices:
+            geo_idx = obj_idx * 2
+            color_idx = obj_idx * 2 + 1
+            selection.append({'source': 'object_study', 'original_index': geo_idx})
+            questions.append(deepcopy(object_qs[geo_idx]))
+            selection.append({'source': 'object_study', 'original_index': color_idx})
+            questions.append(deepcopy(object_qs[color_idx]))
+
+        session['study_selection'] = selection
+
+        combined = {
+            'title': '3D Reconstruction Quality Study',
+            'comment': [
+                'Thank you for participating in this study!',
+                'You will evaluate a random subset of reconstruction results.',
+                'For each question, the first video/image is Ground Truth. '
+                'Rate each method from 1 (worst) to 5 (best).'
+            ],
+            'questions': questions,
+            'submit': 'Submit',
+            'messages': {
+                'error': {'required': 'Field is required'},
+                'success': 'Thank you! Your form has been submitted!'
+            }
+        }
+
+        return render_template('questionnaire.html', questionnaire=combined,
+                               slug='study', form_action=url_for('q10r.study'))
+
+    else:  # POST
+        selection = session.get('study_selection')
+        if not selection:
+            abort(400, "Session expired. Please start again.")
+
+        # Reload questions from files
+        scene_data = _get_questionnaire_data('user_study')
+        object_data = _get_questionnaire_data('object_study')
+
+        questions = []
+        for sel in selection:
+            if sel['source'] == 'user_study':
+                questions.append(deepcopy(
+                    scene_data['questions'][sel['original_index']]))
+            else:
+                questions.append(deepcopy(
+                    object_data['questions'][sel['original_index']]))
+
+        # Parse form submissions
+        submissions = defaultdict(list)
+        form = request.form
+        for name, values in form.lists():
+            if name == 'submit' or name.endswith('.other'):
+                continue
+            if not name.startswith('q'):
+                continue
+            try:
+                rest = name[1:]
+                parts = rest.split('_', 1)
+                n = int(parts[0])
+                opt = parts[1] if len(parts) > 1 else None
+            except ValueError:
+                continue
+
+            if opt is not None:
+                val = values[0].strip() if values else ''
+                submissions[n].append((opt, val))
+            else:
+                submissions[n] = [(s.strip(), None) for s in values
+                                  if s.strip()]
+
+        # Validate required fields
+        error = False
+        errormsg = 'Field is required'
+
+        for i, q in enumerate(questions):
+            s = submissions.get(i, [])
+            is_matrix = q.get('type') == 'matrix'
+
+            if is_matrix:
+                values = [v[1] for v in s]
+                q['matrix_values'] = {v[0]: v[1] for v in s}
+            else:
+                values = [v[0] for v in s]
+
+            required = q.get('required')
+            empty_required = bool(required) and not any(values)
+
+            if empty_required:
+                q['error'] = errormsg
+            if values and not is_matrix:
+                q['value'] = values[0]
+                q['values'] = values
+
+            error = error or empty_required
+
+        if error:
+            combined = {
+                'title': '3D Reconstruction Quality Study',
+                'comment': [
+                    'Thank you for participating in this study!',
+                    'You will evaluate a random subset of reconstruction results.',
+                    'For each question, the first video/image is Ground Truth. '
+                    'Rate each method from 1 (worst) to 5 (best).'
+                ],
+                'questions': questions,
+                'submit': 'Submit',
+                'messages': {
+                    'error': {'required': 'Field is required'},
+                    'success': 'Thank you! Your form has been submitted!'
+                }
+            }
+            return render_template('questionnaire.html', questionnaire=combined,
+                                   slug='study',
+                                   form_action=url_for('q10r.study'))
+
+        # Build structured submission
+        scene_results = []
+        object_results = []
+
+        for i, sel in enumerate(selection):
+            q = questions[i]
+            method_mapping = _extract_method_mapping(q)
+            s = submissions.get(i, [])
+            answers = {v[0]: v[1] for v in s}
+
+            entry = {
+                'label': q.get('label', ''),
+                'method_mapping': method_mapping,
+                'answers': answers
+            }
+
+            if sel['source'] == 'user_study':
+                scene_results.append(entry)
+            else:
+                object_results.append(entry)
+
+        submission_data = {
+            'scene_questions': scene_results,
+            'object_questions': object_results
+        }
+
+        _write_submission(submission_data, 'study')
+        session.pop('study_selection', None)
+
+        return render_template("success.html",
+                               message="Thank you! Your form has been submitted!")
+
+
+@q10r.route('/study/results')
+@requires_auth
+def study_results():
+    sdir = os.path.join(_get_option('SUBMISSIONS_DIR'), 'study')
+    submissions = []
+    try:
+        files = sorted(os.listdir(sdir))
+    except EnvironmentError:
+        files = []
+    for fname in files:
+        if not fname.endswith('.json'):
+            continue
+        with open(os.path.join(sdir, fname)) as f:
+            data = json.load(f)
+        dt = datetime.strptime(fname[:-5], SUBMISSION_DATEFMT)
+        submissions.append((dt, data))
+
+    # Aggregate scores by actual method name
+    scene_agg = defaultdict(lambda: defaultdict(list))
+    object_geo_agg = defaultdict(lambda: defaultdict(list))
+    object_color_agg = defaultdict(lambda: defaultdict(list))
+
+    for dt, data in submissions:
+        for q in data.get('scene_questions', []):
+            mapping = q.get('method_mapping', {})
+            for label, score in q.get('answers', {}).items():
+                method = mapping.get(label, label)
+                scene_agg[method]['rating'].append(int(score))
+
+        for q in data.get('object_questions', []):
+            mapping = q.get('method_mapping', {})
+            is_geo = q.get('label', '').startswith('geo')
+            agg = object_geo_agg if is_geo else object_color_agg
+            for opt, score in q.get('answers', {}).items():
+                parts = opt.split(' ', 1)
+                letter = parts[0]
+                metric = parts[1] if len(parts) > 1 else opt
+                method = mapping.get(letter, letter)
+                agg[method][metric].append(int(score))
+
+    def _avg(agg):
+        result = {}
+        for method, metrics in agg.items():
+            result[method] = {}
+            for metric, scores in metrics.items():
+                result[method][metric] = {
+                    'mean': round(sum(scores) / len(scores), 2),
+                    'count': len(scores)
+                }
+        return result
+
+    return render_template('study_results.html',
+                          submissions=submissions,
+                          scene_stats=_avg(scene_agg),
+                          object_geo_stats=_avg(object_geo_agg),
+                          object_color_stats=_avg(object_color_agg))

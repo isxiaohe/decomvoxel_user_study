@@ -1,4 +1,4 @@
-<form action="{{ url_for('q10r.questionnaire', slug=slug) }}" method="POST">
+<form action="{{ form_action | default(url_for('q10r.questionnaire', slug=slug)) }}" method="POST">
   {% for q in questionnaire.questions %}
     {% set qloop = loop %}
     {% set qid = "q{0}".format(loop.index0) %}
@@ -40,7 +40,7 @@
             {% if m.type == "image" %}
               <img src="{{m.source}}" style="max-width: 260px; width: 100%;">
             {% elif m.type == "video" %}
-              <video style="max-width: 260px; width: 100%;" controls autoplay loop>
+              <video style="max-width: 260px; width: 100%;" autoplay loop muted playsinline disablepictureinpicture controlslist="nodownload nofullscreen noremoteplayback">
                 <source src="{{m.source}}" type="video/mp4">
               </video>
             {% elif m.type == "point" %}
@@ -58,7 +58,7 @@
                 {% if m.type == "image" %}
                   <img src="{{m.source}}" style="width: 100%; display: block;">
                 {% elif m.type == "video" %}
-                  <video style="width: 100%; display: block;" controls autoplay loop>
+                  <video style="width: 100%; display: block;" autoplay loop muted playsinline disablepictureinpicture controlslist="nodownload nofullscreen noremoteplayback">
                     <source src="{{m.source}}" type="video/mp4">
                   </video>
                 {% elif m.type == "placeholder" %}
@@ -127,6 +127,13 @@
 
     </div>
   {% endfor %}
+  <!-- disable video interaction -->
+  <script>
+  document.querySelectorAll('.card video').forEach(v => {
+    v.controls = false;
+    v.style.pointerEvents = 'none';
+  });
+  </script>
   <!-- submit button -->
   <div class="mt-3 mb-3" style="text-align: center;">
     <button class="btn btn-primary btn-lg" name="submit">

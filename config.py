@@ -1,6 +1,7 @@
 import os
 
 DEBUG = True
+SECRET_KEY = 'decom-voxel-study-session-key'
 
 curdir = os.path.abspath(os.path.dirname(__file__))
 

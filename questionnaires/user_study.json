@@ -52,7 +52,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     },
     {
       "type": "matrix",
@@ -99,7 +108,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     },
     {
       "type": "matrix",
@@ -146,7 +164,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     },
     {
       "type": "matrix",
@@ -193,7 +220,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     },
     {
       "type": "matrix",
@@ -240,7 +276,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     },
     {
       "type": "matrix",
@@ -287,7 +332,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     },
     {
       "type": "matrix",
@@ -334,7 +388,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     },
     {
       "type": "matrix",
@@ -381,7 +444,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     },
     {
       "type": "matrix",
@@ -428,7 +500,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     },
     {
       "type": "matrix",
@@ -475,7 +556,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     },
     {
       "type": "matrix",
@@ -522,7 +612,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     },
     {
       "type": "matrix",
@@ -569,7 +668,16 @@
       ],
       "min": 1,
       "max": 5,
-      "step": 1
+      "step": 1,
+      "media_labels": [
+        "Ground Truth",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
     }
   ]
 }
