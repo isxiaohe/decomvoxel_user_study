@@ -51,14 +51,27 @@
           </div>
           <!-- remaining media items in a grid -->
           {% if q.media|length > 1 %}
+          {% if q.type == "ranking" %}
+          {% set rv = q.get('rank_values') or {} %}
+          {% endif %}
           <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;">
             {% for m in q.media[1:] %}
               <div style="text-align: center;">
                 <div style="font-weight: bold; margin-bottom: 4px;">{{ q.media_labels[loop.index] }}</div>
+                {% if q.type == "ranking" and q.media_labels[loop.index] in q.rank_labels %}
+                <select name="{{ qid }}_{{ q.media_labels[loop.index] }}" class="form-select form-select-sm" style="width:auto; margin: 0 auto 4px auto;">
+                  <option value="">-- 请选择排名 --</option>
+                  {% for r in range(1, q.rank_count + 1) %}
+                  <option value="{{ r }}" {{ "selected" if rv.get(q.media_labels[loop.index]) == r else "" }}>
+                    {{ r }}{% if r == 1 %} (最好){% elif r == q.rank_count %} (最差){% endif %}
+                  </option>
+                  {% endfor %}
+                </select>
+                {% endif %}
                 {% if m.type == "image" %}
                   <img src="{{m.source}}" style="width: 100%; display: block;">
                 {% elif m.type == "video" %}
-                  <video style="width: 100%; display: block;" autoplay loop muted playsinline disablepictureinpicture controlslist="nodownload nofullscreen noremoteplayback">
+                  <video style="width: 100%; display: block;" autoplay loop muted playsinline controls controlslist="nodownload nofullscreen noremoteplayback">
                     <source src="{{m.source}}" type="video/mp4">
                   </video>
                 {% elif m.type == "placeholder" %}
@@ -128,42 +141,14 @@
             {% if q.error %}
             <p class="text-danger" style="text-align: center;">{{ q.error }}</p>
             {% endif %}
-            <table class="table">
-              <thead>
-                <tr><th style="text-align:center;">方法</th><th style="text-align:center;">排名</th></tr>
-              </thead>
-              <tbody>
-                {% set rv = q.get('rank_values') or {} %}
-                {% for label in q.rank_labels %}
-                <tr>
-                  <th scope="row" style="text-align:center; font-size:1.2em;">{{ label }}</th>
-                  <td style="text-align:center;">
-                    <select name="{{ qid }}_{{ label }}" class="form-select form-select-sm" style="width:auto; margin:auto;">
-                      <option value="">--</option>
-                      {% for r in range(1, q.rank_count + 1) %}
-                      <option value="{{ r }}" {{ "selected" if rv.get(label) == r else "" }}>
-                        {{ r }}{% if r == 1 %} (最好){% elif r == q.rank_count %} (最差){% endif %}
-                      </option>
-                      {% endfor %}
-                    </select>
-                  </td>
-                </tr>
-                {% endfor %}
-              </tbody>
-            </table>
           {% endif %}
         </div>
       </div>
 
     </div>
   {% endfor %}
-  <!-- disable video interaction + enforce unique ranks -->
+  <!-- enforce unique ranks -->
   <script>
-  document.querySelectorAll('.card video').forEach(v => {
-    v.controls = false;
-    v.style.pointerEvents = 'none';
-  });
-
   document.querySelectorAll('.card').forEach(card => {
     const selects = card.querySelectorAll('select[name^="q"]');
     if (selects.length === 0) return;
