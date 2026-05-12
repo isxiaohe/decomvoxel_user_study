@@ -10,7 +10,7 @@
     <div class="alert alert-light mx-auto" role="alert" style="min-width: 500px; max-width: 1000px;">
       <!-- silly multiple-line comments from json -->
       {% for line in questionnaire.comment %}
-        <p> {{ line }} </p>
+        <p> {{ line | safe }} </p>
       {% endfor %}
     </div>
   {% endif %}

@@ -29,9 +29,15 @@
             {{ q.help }}
           {% endif %}
         </p>
-        
+
         <!-- extra media -->
         {% if q.media %}
+        {% set has_video = q.media | selectattr('type', 'equalto', 'video') | list | length > 0 %}
+        {% if has_video %}
+        <div style="text-align: center; margin-bottom: 8px;">
+          <button type="button" class="btn btn-outline-secondary btn-sm video-toggle" onclick="toggleVideos(this)">暂停</button>
+        </div>
+        {% endif %}
         <div class="container-fluid px-0">
           <!-- first media item (GT) on top, centered -->
           <div style="text-align: center; margin-bottom: 16px;">
@@ -71,7 +77,7 @@
                 {% if m.type == "image" %}
                   <img src="{{m.source}}" style="width: 100%; display: block;">
                 {% elif m.type == "video" %}
-                  <video style="width: 100%; display: block;" autoplay loop muted playsinline controls controlslist="nodownload nofullscreen noremoteplayback">
+                  <video style="width: 100%; display: block;" autoplay loop muted playsinline disablepictureinpicture controlslist="nodownload nofullscreen noremoteplayback">
                     <source src="{{m.source}}" type="video/mp4">
                   </video>
                 {% elif m.type == "placeholder" %}
@@ -147,8 +153,54 @@
 
     </div>
   {% endfor %}
-  <!-- enforce unique ranks -->
+  <!-- video sync + enforce unique ranks -->
   <script>
+  function toggleVideos(btn) {
+    const card = btn.closest('.card');
+    const videos = card.querySelectorAll('video');
+    const paused = videos.length > 0 && videos[0].paused;
+    videos.forEach(v => {
+      if (paused) v.play(); else v.pause();
+    });
+    btn.textContent = paused ? '暂停' : '播放';
+  }
+
+  // Sync all videos within each card
+  document.querySelectorAll('.card').forEach(card => {
+    const videos = Array.from(card.querySelectorAll('video'));
+    if (videos.length < 2) return;
+
+    let syncing = false;
+    // Use the first video as master
+    const master = videos[0];
+
+    master.addEventListener('timeupdate', () => {
+      if (syncing) return;
+      syncing = true;
+      const t = master.currentTime;
+      videos.forEach(v => {
+        if (v === master) return;
+        if (Math.abs(v.currentTime - t) > 0.1) {
+          v.currentTime = t;
+        }
+      });
+      syncing = false;
+    });
+
+    // Keep play/pause in sync
+    master.addEventListener('play', () => {
+      videos.forEach(v => { if (v.paused) v.play(); });
+      const btn = card.querySelector('.video-toggle');
+      if (btn) btn.textContent = '暂停';
+    });
+    master.addEventListener('pause', () => {
+      videos.forEach(v => { if (!v.paused) v.pause(); });
+      const btn = card.querySelector('.video-toggle');
+      if (btn) btn.textContent = '播放';
+    });
+  });
+
+  // Enforce unique ranks
   document.querySelectorAll('.card').forEach(card => {
     const selects = card.querySelectorAll('select[name^="q"]');
     if (selects.length === 0) return;
