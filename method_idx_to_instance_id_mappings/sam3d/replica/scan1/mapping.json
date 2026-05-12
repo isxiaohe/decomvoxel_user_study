@@ -1,0 +1,58 @@
+{
+  "scene_path": "replica/scan1/scene_meshes_world.glb",
+  "background": {
+    "mesh_name": "pointmap_world",
+    "glb_name": "pointmap_world"
+  },
+  "objects": [
+    {
+      "idx": 9,
+      "mask": "009",
+      "cls": "1-0",
+      "mesh_name": "009-1-0",
+      "glb_name": "009-1-0"
+    },
+    {
+      "idx": 11,
+      "mask": "011",
+      "cls": "1-0",
+      "mesh_name": "011-1-0",
+      "glb_name": "011-1-0"
+    },
+    {
+      "idx": 35,
+      "mask": "035",
+      "cls": "2-0",
+      "mesh_name": "035-2-0",
+      "glb_name": "035-2-0"
+    },
+    {
+      "idx": 43,
+      "mask": "043",
+      "cls": "2-0",
+      "mesh_name": "043-2-0",
+      "glb_name": "043-2-0"
+    },
+    {
+      "idx": 73,
+      "mask": "073",
+      "cls": "1-0",
+      "mesh_name": "073-1-0",
+      "glb_name": "073-1-0"
+    },
+    {
+      "idx": 74,
+      "mask": "074",
+      "cls": "1-0",
+      "mesh_name": "074-1-0",
+      "glb_name": "074-1-0"
+    },
+    {
+      "idx": 77,
+      "mask": "077",
+      "cls": "1-0",
+      "mesh_name": "077-1-0",
+      "glb_name": "077-1-0"
+    }
+  ]
+}

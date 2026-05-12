@@ -8,3 +8,8 @@ static/videos/
 analyze.py
 
 static/data
+static/renders/
+static/renders.zip
+static/full_scene_videos/
+renders/
+.DS_Store

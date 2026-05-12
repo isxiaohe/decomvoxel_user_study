@@ -1,0 +1,100 @@
+{
+  "scene_path": "scannetpp/scan8/scene_meshes_world.glb",
+  "background": {
+    "mesh_name": "pointmap_world",
+    "glb_name": "pointmap_world"
+  },
+  "objects": [
+    {
+      "idx": 18,
+      "mask": "018",
+      "cls": "a-chair",
+      "mesh_name": "018-a-chair",
+      "glb_name": "018-a-chair"
+    },
+    {
+      "idx": 19,
+      "mask": "019",
+      "cls": "a-chair",
+      "mesh_name": "019-a-chair",
+      "glb_name": "019-a-chair"
+    },
+    {
+      "idx": 20,
+      "mask": "020",
+      "cls": "a-chair",
+      "mesh_name": "020-a-chair",
+      "glb_name": "020-a-chair"
+    },
+    {
+      "idx": 24,
+      "mask": "024",
+      "cls": "a-laptop",
+      "mesh_name": "024-a-laptop",
+      "glb_name": "024-a-laptop"
+    },
+    {
+      "idx": 30,
+      "mask": "030",
+      "cls": "a-bottle",
+      "mesh_name": "030-a-bottle",
+      "glb_name": "030-a-bottle"
+    },
+    {
+      "idx": 32,
+      "mask": "032",
+      "cls": "a-backpack",
+      "mesh_name": "032-a-backpack",
+      "glb_name": "032-a-backpack"
+    },
+    {
+      "idx": 35,
+      "mask": "035",
+      "cls": "a-chair",
+      "mesh_name": "035-a-chair",
+      "glb_name": "035-a-chair"
+    },
+    {
+      "idx": 41,
+      "mask": "041",
+      "cls": "a-table",
+      "mesh_name": "041-a-table",
+      "glb_name": "041-a-table"
+    },
+    {
+      "idx": 52,
+      "mask": "052",
+      "cls": "a-pedestal-fan",
+      "mesh_name": "052-a-pedestal-fan",
+      "glb_name": "052-a-pedestal-fan"
+    },
+    {
+      "idx": 59,
+      "mask": "059",
+      "cls": "a-trash-can",
+      "mesh_name": "059-a-trash-can",
+      "glb_name": "059-a-trash-can"
+    },
+    {
+      "idx": 62,
+      "mask": "062",
+      "cls": "a-box",
+      "mesh_name": "062-a-box",
+      "glb_name": "062-a-box"
+    },
+    {
+      "idx": 65,
+      "mask": "065",
+      "cls": "a-watering-can",
+      "mesh_name": "065-a-watering-can",
+      "glb_name": "065-a-watering-can"
+    },
+    {
+      "idx": 67,
+      "mask": "067",
+      "cls": "a-cabinet",
+      "mesh_name": "067-a-cabinet",
+      "glb_name": "067-a-cabinet"
+    }
+  ]
+}

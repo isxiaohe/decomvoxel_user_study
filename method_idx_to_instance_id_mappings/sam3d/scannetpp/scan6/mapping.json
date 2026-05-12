@@ -1,0 +1,121 @@
+{
+  "scene_path": "scannetpp/scan6/scene_meshes_world.glb",
+  "background": {
+    "mesh_name": "pointmap_world",
+    "glb_name": "pointmap_world"
+  },
+  "objects": [
+    {
+      "idx": 4,
+      "mask": "004",
+      "cls": "a-pedestal-fan",
+      "mesh_name": "004-a-pedestal-fan",
+      "glb_name": "004-a-pedestal-fan"
+    },
+    {
+      "idx": 18,
+      "mask": "018",
+      "cls": "a-office-chair",
+      "mesh_name": "018-a-office-chair",
+      "glb_name": "018-a-office-chair"
+    },
+    {
+      "idx": 19,
+      "mask": "019",
+      "cls": "a-chair",
+      "mesh_name": "019-a-chair",
+      "glb_name": "019-a-chair"
+    },
+    {
+      "idx": 41,
+      "mask": "041",
+      "cls": "a-storage-cabinet",
+      "mesh_name": "041-a-storage-cabinet",
+      "glb_name": "041-a-storage-cabinet"
+    },
+    {
+      "idx": 44,
+      "mask": "044",
+      "cls": "a-trash-bin",
+      "mesh_name": "044-a-trash-bin",
+      "glb_name": "044-a-trash-bin"
+    },
+    {
+      "idx": 50,
+      "mask": "050",
+      "cls": "a-table",
+      "mesh_name": "050-a-table",
+      "glb_name": "050-a-table"
+    },
+    {
+      "idx": 53,
+      "mask": "053",
+      "cls": "a-table",
+      "mesh_name": "053-a-table",
+      "glb_name": "053-a-table"
+    },
+    {
+      "idx": 54,
+      "mask": "054",
+      "cls": "a-trash-bin",
+      "mesh_name": "054-a-trash-bin",
+      "glb_name": "054-a-trash-bin"
+    },
+    {
+      "idx": 55,
+      "mask": "055",
+      "cls": "a-cabinet",
+      "mesh_name": "055-a-cabinet",
+      "glb_name": "055-a-cabinet"
+    },
+    {
+      "idx": 61,
+      "mask": "061",
+      "cls": "a-office-chair",
+      "mesh_name": "061-a-office-chair",
+      "glb_name": "061-a-office-chair"
+    },
+    {
+      "idx": 63,
+      "mask": "063",
+      "cls": "a-office-chair",
+      "mesh_name": "063-a-office-chair",
+      "glb_name": "063-a-office-chair"
+    },
+    {
+      "idx": 64,
+      "mask": "064",
+      "cls": "a-monitor",
+      "mesh_name": "064-a-monitor",
+      "glb_name": "064-a-monitor"
+    },
+    {
+      "idx": 66,
+      "mask": "066",
+      "cls": "a-monitor",
+      "mesh_name": "066-a-monitor",
+      "glb_name": "066-a-monitor"
+    },
+    {
+      "idx": 67,
+      "mask": "067",
+      "cls": "a-monitor",
+      "mesh_name": "067-a-monitor",
+      "glb_name": "067-a-monitor"
+    },
+    {
+      "idx": 75,
+      "mask": "075",
+      "cls": "a-mug",
+      "mesh_name": "075-a-mug",
+      "glb_name": "075-a-mug"
+    },
+    {
+      "idx": 77,
+      "mask": "077",
+      "cls": "a-table",
+      "mesh_name": "077-a-table",
+      "glb_name": "077-a-table"
+    }
+  ]
+}

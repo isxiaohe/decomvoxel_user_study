@@ -1,0 +1,86 @@
+{
+  "scene_path": "replica/scan3/scene_meshes_world.glb",
+  "background": {
+    "mesh_name": "pointmap_world",
+    "glb_name": "pointmap_world"
+  },
+  "objects": [
+    {
+      "idx": 3,
+      "mask": "003",
+      "cls": "dining-chair",
+      "mesh_name": "003-dining-chair",
+      "glb_name": "003-dining-chair"
+    },
+    {
+      "idx": 5,
+      "mask": "005",
+      "cls": "table",
+      "mesh_name": "005-table",
+      "glb_name": "005-table"
+    },
+    {
+      "idx": 6,
+      "mask": "006",
+      "cls": "dining-chair",
+      "mesh_name": "006-dining-chair",
+      "glb_name": "006-dining-chair"
+    },
+    {
+      "idx": 7,
+      "mask": "007",
+      "cls": "dining-chair",
+      "mesh_name": "007-dining-chair",
+      "glb_name": "007-dining-chair"
+    },
+    {
+      "idx": 9,
+      "mask": "009",
+      "cls": "dining-chair",
+      "mesh_name": "009-dining-chair",
+      "glb_name": "009-dining-chair"
+    },
+    {
+      "idx": 11,
+      "mask": "011",
+      "cls": "dining-chair",
+      "mesh_name": "011-dining-chair",
+      "glb_name": "011-dining-chair"
+    },
+    {
+      "idx": 12,
+      "mask": "012",
+      "cls": "dining-chair",
+      "mesh_name": "012-dining-chair",
+      "glb_name": "012-dining-chair"
+    },
+    {
+      "idx": 13,
+      "mask": "013",
+      "cls": "dining-chair",
+      "mesh_name": "013-dining-chair",
+      "glb_name": "013-dining-chair"
+    },
+    {
+      "idx": 14,
+      "mask": "014",
+      "cls": "plant",
+      "mesh_name": "014-plant",
+      "glb_name": "014-plant"
+    },
+    {
+      "idx": 18,
+      "mask": "018",
+      "cls": "object",
+      "mesh_name": "018-object",
+      "glb_name": "018-object"
+    },
+    {
+      "idx": 48,
+      "mask": "048",
+      "cls": "dining-chair",
+      "mesh_name": "048-dining-chair",
+      "glb_name": "048-dining-chair"
+    }
+  ]
+}

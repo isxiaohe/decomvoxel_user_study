@@ -1,0 +1,102 @@
+{
+  "scene_path": "scannetpp/scan8/scene_combined.glb",
+  "background": null,
+  "objects": [
+    {
+      "idx": 16,
+      "mask": "016",
+      "mesh_name": "obj_016",
+      "glb_name": "geometry_0"
+    },
+    {
+      "idx": 18,
+      "mask": "018",
+      "mesh_name": "obj_018",
+      "glb_name": "geometry_1"
+    },
+    {
+      "idx": 19,
+      "mask": "019",
+      "mesh_name": "obj_019",
+      "glb_name": "geometry_2"
+    },
+    {
+      "idx": 20,
+      "mask": "020",
+      "mesh_name": "obj_020",
+      "glb_name": "geometry_3"
+    },
+    {
+      "idx": 24,
+      "mask": "024",
+      "mesh_name": "obj_024",
+      "glb_name": "geometry_4"
+    },
+    {
+      "idx": 30,
+      "mask": "030",
+      "mesh_name": "obj_030",
+      "glb_name": "geometry_5"
+    },
+    {
+      "idx": 32,
+      "mask": "032",
+      "mesh_name": "obj_032",
+      "glb_name": "geometry_6"
+    },
+    {
+      "idx": 35,
+      "mask": "035",
+      "mesh_name": "obj_035",
+      "glb_name": "geometry_7"
+    },
+    {
+      "idx": 41,
+      "mask": "041",
+      "mesh_name": "obj_041",
+      "glb_name": "geometry_8"
+    },
+    {
+      "idx": 52,
+      "mask": "052",
+      "mesh_name": "obj_052",
+      "glb_name": "geometry_9"
+    },
+    {
+      "idx": 59,
+      "mask": "059",
+      "mesh_name": "obj_059",
+      "glb_name": "geometry_10"
+    },
+    {
+      "idx": 62,
+      "mask": "062",
+      "mesh_name": "obj_062",
+      "glb_name": "geometry_11"
+    },
+    {
+      "idx": 65,
+      "mask": "065",
+      "mesh_name": "obj_065",
+      "glb_name": "geometry_12"
+    },
+    {
+      "idx": 66,
+      "mask": "066",
+      "mesh_name": "obj_066",
+      "glb_name": "geometry_13"
+    },
+    {
+      "idx": 67,
+      "mask": "067",
+      "mesh_name": "obj_067",
+      "glb_name": "geometry_14"
+    },
+    {
+      "idx": 69,
+      "mask": "069",
+      "mesh_name": "obj_069",
+      "glb_name": "geometry_15"
+    }
+  ]
+}

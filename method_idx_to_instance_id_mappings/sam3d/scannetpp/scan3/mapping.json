@@ -1,0 +1,93 @@
+{
+  "scene_path": "scannetpp/scan3/scene_meshes_world.glb",
+  "background": {
+    "mesh_name": "pointmap_world",
+    "glb_name": "pointmap_world"
+  },
+  "objects": [
+    {
+      "idx": 1,
+      "mask": "001",
+      "cls": "a-chair",
+      "mesh_name": "001-a-chair",
+      "glb_name": "001-a-chair"
+    },
+    {
+      "idx": 4,
+      "mask": "004",
+      "cls": "a-table",
+      "mesh_name": "004-a-table",
+      "glb_name": "004-a-table"
+    },
+    {
+      "idx": 8,
+      "mask": "008",
+      "cls": "a-storage-cabinet",
+      "mesh_name": "008-a-storage-cabinet",
+      "glb_name": "008-a-storage-cabinet"
+    },
+    {
+      "idx": 10,
+      "mask": "010",
+      "cls": "a-chair",
+      "mesh_name": "010-a-chair",
+      "glb_name": "010-a-chair"
+    },
+    {
+      "idx": 11,
+      "mask": "011",
+      "cls": "a-cabinet",
+      "mesh_name": "011-a-cabinet",
+      "glb_name": "011-a-cabinet"
+    },
+    {
+      "idx": 15,
+      "mask": "015",
+      "cls": "a-chair",
+      "mesh_name": "015-a-chair",
+      "glb_name": "015-a-chair"
+    },
+    {
+      "idx": 20,
+      "mask": "020",
+      "cls": "a-bookshelf",
+      "mesh_name": "020-a-bookshelf",
+      "glb_name": "020-a-bookshelf"
+    },
+    {
+      "idx": 39,
+      "mask": "039",
+      "cls": "a-table",
+      "mesh_name": "039-a-table",
+      "glb_name": "039-a-table"
+    },
+    {
+      "idx": 41,
+      "mask": "041",
+      "cls": "a-printer",
+      "mesh_name": "041-a-printer",
+      "glb_name": "041-a-printer"
+    },
+    {
+      "idx": 42,
+      "mask": "042",
+      "cls": "a-printer",
+      "mesh_name": "042-a-printer",
+      "glb_name": "042-a-printer"
+    },
+    {
+      "idx": 50,
+      "mask": "050",
+      "cls": "a-table",
+      "mesh_name": "050-a-table",
+      "glb_name": "050-a-table"
+    },
+    {
+      "idx": 57,
+      "mask": "057",
+      "cls": "a-tv",
+      "mesh_name": "057-a-tv",
+      "glb_name": "057-a-tv"
+    }
+  ]
+}

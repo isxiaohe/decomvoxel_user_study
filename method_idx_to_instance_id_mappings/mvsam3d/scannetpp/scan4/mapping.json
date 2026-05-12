@@ -1,0 +1,135 @@
+{
+  "scene_path": "scannetpp/scan4/result_multiobj_merged_scene_inverse.glb",
+  "background": {
+    "mesh_name": "da3_geometry_0",
+    "glb_name": "geometry_0"
+  },
+  "objects": [
+    {
+      "idx": 0,
+      "mask": "017",
+      "cls": "a-box",
+      "mesh_name": "sam3d_object_0_017-a-box",
+      "glb_name": "result_merged_scene_inverse.glb"
+    },
+    {
+      "idx": 1,
+      "mask": "021",
+      "cls": "a-trash-bin",
+      "mesh_name": "sam3d_object_1_021-a-trash-bin",
+      "glb_name": "result_merged_scene_inverse.glb_1"
+    },
+    {
+      "idx": 2,
+      "mask": "028",
+      "cls": "a-box",
+      "mesh_name": "sam3d_object_2_028-a-box",
+      "glb_name": "result_merged_scene_inverse.glb_2"
+    },
+    {
+      "idx": 3,
+      "mask": "029",
+      "cls": "a",
+      "mesh_name": "sam3d_object_3_029-a-object",
+      "glb_name": "result_merged_scene_inverse.glb_3"
+    },
+    {
+      "idx": 4,
+      "mask": "042",
+      "cls": "a-shelf",
+      "mesh_name": "sam3d_object_4_042-a-shelf",
+      "glb_name": "result_merged_scene_inverse.glb_4"
+    },
+    {
+      "idx": 5,
+      "mask": "049",
+      "cls": "a-cup",
+      "mesh_name": "sam3d_object_5_049-a-cup",
+      "glb_name": "result_merged_scene_inverse.glb_5"
+    },
+    {
+      "idx": 6,
+      "mask": "050",
+      "cls": "a-cup",
+      "mesh_name": "sam3d_object_6_050-a-cup",
+      "glb_name": "result_merged_scene_inverse.glb_6"
+    },
+    {
+      "idx": 7,
+      "mask": "052",
+      "cls": "a-tea-box",
+      "mesh_name": "sam3d_object_7_052-a-tea-box",
+      "glb_name": "result_merged_scene_inverse.glb_7"
+    },
+    {
+      "idx": 8,
+      "mask": "056",
+      "cls": "a-coffee-machine",
+      "mesh_name": "sam3d_object_8_056-a-coffee-machine",
+      "glb_name": "result_merged_scene_inverse.glb_8"
+    },
+    {
+      "idx": 9,
+      "mask": "058",
+      "cls": "a-fire-extinguisher",
+      "mesh_name": "sam3d_object_9_058-a-fire-extinguisher",
+      "glb_name": "result_merged_scene_inverse.glb_9"
+    },
+    {
+      "idx": 10,
+      "mask": "059",
+      "cls": "a-bottle",
+      "mesh_name": "sam3d_object_10_059-a-bottle",
+      "glb_name": "result_merged_scene_inverse.glb_10"
+    },
+    {
+      "idx": 11,
+      "mask": "060",
+      "cls": "a",
+      "mesh_name": "sam3d_object_11_060-a-object",
+      "glb_name": "result_merged_scene_inverse.glb_11"
+    },
+    {
+      "idx": 12,
+      "mask": "063",
+      "cls": "a-kettle",
+      "mesh_name": "sam3d_object_12_063-a-kettle",
+      "glb_name": "result_merged_scene_inverse.glb_12"
+    },
+    {
+      "idx": 13,
+      "mask": "066",
+      "cls": "a-mug",
+      "mesh_name": "sam3d_object_13_066-a-mug",
+      "glb_name": "result_merged_scene_inverse.glb_13"
+    },
+    {
+      "idx": 14,
+      "mask": "069",
+      "cls": "a-box",
+      "mesh_name": "sam3d_object_14_069-a-box",
+      "glb_name": "result_merged_scene_inverse.glb_14"
+    },
+    {
+      "idx": 15,
+      "mask": "070",
+      "cls": "a-microwave",
+      "mesh_name": "sam3d_object_15_070-a-microwave",
+      "glb_name": "result_merged_scene_inverse.glb_15"
+    },
+    {
+      "idx": 16,
+      "mask": "071",
+      "cls": "a-stove",
+      "mesh_name": "sam3d_object_16_071-a-stove",
+      "glb_name": "result_merged_scene_inverse.glb_16"
+    },
+    {
+      "idx": 17,
+      "mask": "072",
+      "cls": "a-kettle",
+      "mesh_name": "sam3d_object_17_072-a-kettle",
+      "glb_name": "result_merged_scene_inverse.glb_17"
+    }
+  ]
+}

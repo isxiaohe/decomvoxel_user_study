@@ -1,0 +1,100 @@
+{
+  "scene_path": "scannetpp/scan5/scene_meshes_world.glb",
+  "background": {
+    "mesh_name": "pointmap_world",
+    "glb_name": "pointmap_world"
+  },
+  "objects": [
+    {
+      "idx": 9,
+      "mask": "009",
+      "cls": "a-cabinet",
+      "mesh_name": "009-a-cabinet",
+      "glb_name": "009-a-cabinet"
+    },
+    {
+      "idx": 12,
+      "mask": "012",
+      "cls": "a-chair",
+      "mesh_name": "012-a-chair",
+      "glb_name": "012-a-chair"
+    },
+    {
+      "idx": 13,
+      "mask": "013",
+      "cls": "a-office-chair",
+      "mesh_name": "013-a-office-chair",
+      "glb_name": "013-a-office-chair"
+    },
+    {
+      "idx": 14,
+      "mask": "014",
+      "cls": "a-chair",
+      "mesh_name": "014-a-chair",
+      "glb_name": "014-a-chair"
+    },
+    {
+      "idx": 15,
+      "mask": "015",
+      "cls": "a-table",
+      "mesh_name": "015-a-table",
+      "glb_name": "015-a-table"
+    },
+    {
+      "idx": 16,
+      "mask": "016",
+      "cls": "a-table",
+      "mesh_name": "016-a-table",
+      "glb_name": "016-a-table"
+    },
+    {
+      "idx": 25,
+      "mask": "025",
+      "cls": "a-monitor",
+      "mesh_name": "025-a-monitor",
+      "glb_name": "025-a-monitor"
+    },
+    {
+      "idx": 26,
+      "mask": "026",
+      "cls": "a-keyboard",
+      "mesh_name": "026-a-keyboard",
+      "glb_name": "026-a-keyboard"
+    },
+    {
+      "idx": 28,
+      "mask": "028",
+      "cls": "a-plant-pot",
+      "mesh_name": "028-a-plant-pot",
+      "glb_name": "028-a-plant-pot"
+    },
+    {
+      "idx": 31,
+      "mask": "031",
+      "cls": "a-telephone",
+      "mesh_name": "031-a-telephone",
+      "glb_name": "031-a-telephone"
+    },
+    {
+      "idx": 34,
+      "mask": "034",
+      "cls": "a-table-lamp",
+      "mesh_name": "034-a-table-lamp",
+      "glb_name": "034-a-table-lamp"
+    },
+    {
+      "idx": 36,
+      "mask": "036",
+      "cls": "a-helmet",
+      "mesh_name": "036-a-helmet",
+      "glb_name": "036-a-helmet"
+    },
+    {
+      "idx": 92,
+      "mask": "092",
+      "cls": "a-keyboard",
+      "mesh_name": "092-a-keyboard",
+      "glb_name": "092-a-keyboard"
+    }
+  ]
+}

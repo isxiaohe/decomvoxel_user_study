@@ -1,0 +1,575 @@
+{
+  "title": "Scene Reconstruction Quality Assessment",
+  "comment": [
+    "In this study, you will evaluate the quality of 3D scene reconstruction methods.",
+    "For each scene, you will see a Ground Truth reference video followed by 6 reconstructed results (labeled A-F in order).",
+    "Please rate each method from 1 (very poor) to 5 (excellent) based on how well it reconstructs the scene compared to the ground truth.",
+    "The methods are presented in random anonymous order."
+  ],
+  "questions": [
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/replica/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/replica/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/replica/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/replica/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/replica/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/replica/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/replica/scan1/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/replica/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/replica/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/replica/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/replica/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/replica/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/replica/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/replica/scan2/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/replica/scan3/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/replica/scan3/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/replica/scan3/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/replica/scan3/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/replica/scan3/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/replica/scan3/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/replica/scan3/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/replica/scan4/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/replica/scan4/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/replica/scan4/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/replica/scan4/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/replica/scan4/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/replica/scan4/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/replica/scan4/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/replica/scan5/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/replica/scan5/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/replica/scan5/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/replica/scan5/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/replica/scan5/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/replica/scan5/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/replica/scan5/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/replica/scan6/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/replica/scan6/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/replica/scan6/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/replica/scan6/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/replica/scan6/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/replica/scan6/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/replica/scan6/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/replica/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/replica/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/replica/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/replica/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/replica/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/replica/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/replica/scan7/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/replica/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/replica/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/replica/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/replica/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/replica/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/replica/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/replica/scan8/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/scannetpp/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/scannetpp/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/scannetpp/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/scannetpp/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/scannetpp/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/scannetpp/scan1/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/scannetpp/scan1/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/scannetpp/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/scannetpp/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/scannetpp/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/scannetpp/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/scannetpp/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/scannetpp/scan2/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/scannetpp/scan2/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/scannetpp/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/scannetpp/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/scannetpp/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/scannetpp/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/scannetpp/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/scannetpp/scan7/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/scannetpp/scan7/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "type": "matrix",
+      "label": "full scene",
+      "media": [
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/gt/scannetpp/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/simrecon/scannetpp/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/ours/scannetpp/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/dprecon/scannetpp/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/mvsam3d/scannetpp/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/sam3d/scannetpp/scan8/full_scene.mp4"
+        },
+        {
+          "type": "video",
+          "source": "static/full_scene_videos/shaper/scannetpp/scan8/full_scene.mp4"
+        }
+      ],
+      "help": "The first video is Ground Truth (reference). The following videos are methods A to F in order. Please rate each method from 1 (worst) to 5 (best).",
+      "required": true,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "min": 1,
+      "max": 5,
+      "step": 1
+    }
+  ]
+}

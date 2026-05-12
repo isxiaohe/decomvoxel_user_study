@@ -1,0 +1,128 @@
+{
+  "scene_path": "scannetpp/scan2/scene_meshes_world.glb",
+  "background": {
+    "mesh_name": "pointmap_world",
+    "glb_name": "pointmap_world"
+  },
+  "objects": [
+    {
+      "idx": 9,
+      "mask": "009",
+      "cls": "a-cabinet",
+      "mesh_name": "009-a-cabinet",
+      "glb_name": "009-a-cabinet"
+    },
+    {
+      "idx": 11,
+      "mask": "011",
+      "cls": "a-chair",
+      "mesh_name": "011-a-chair",
+      "glb_name": "011-a-chair"
+    },
+    {
+      "idx": 14,
+      "mask": "014",
+      "cls": "a-chair",
+      "mesh_name": "014-a-chair",
+      "glb_name": "014-a-chair"
+    },
+    {
+      "idx": 15,
+      "mask": "015",
+      "cls": "a-office-chair",
+      "mesh_name": "015-a-office-chair",
+      "glb_name": "015-a-office-chair"
+    },
+    {
+      "idx": 16,
+      "mask": "016",
+      "cls": "a-sofa",
+      "mesh_name": "016-a-sofa",
+      "glb_name": "016-a-sofa"
+    },
+    {
+      "idx": 17,
+      "mask": "017",
+      "cls": "a-table",
+      "mesh_name": "017-a-table",
+      "glb_name": "017-a-table"
+    },
+    {
+      "idx": 18,
+      "mask": "018",
+      "cls": "a-table",
+      "mesh_name": "018-a-table",
+      "glb_name": "018-a-table"
+    },
+    {
+      "idx": 19,
+      "mask": "019",
+      "cls": "a-table",
+      "mesh_name": "019-a-table",
+      "glb_name": "019-a-table"
+    },
+    {
+      "idx": 23,
+      "mask": "023",
+      "cls": "a-bookshelf",
+      "mesh_name": "023-a-bookshelf",
+      "glb_name": "023-a-bookshelf"
+    },
+    {
+      "idx": 43,
+      "mask": "043",
+      "cls": "a-vase",
+      "mesh_name": "043-a-vase",
+      "glb_name": "043-a-vase"
+    },
+    {
+      "idx": 48,
+      "mask": "048",
+      "cls": "a-bookshelf",
+      "mesh_name": "048-a-bookshelf",
+      "glb_name": "048-a-bookshelf"
+    },
+    {
+      "idx": 77,
+      "mask": "077",
+      "cls": "a-barbell",
+      "mesh_name": "077-a-barbell",
+      "glb_name": "077-a-barbell"
+    },
+    {
+      "idx": 94,
+      "mask": "094",
+      "cls": "a-trash-bin",
+      "mesh_name": "094-a-trash-bin",
+      "glb_name": "094-a-trash-bin"
+    },
+    {
+      "idx": 95,
+      "mask": "095",
+      "cls": "a-trash-bin",
+      "mesh_name": "095-a-trash-bin",
+      "glb_name": "095-a-trash-bin"
+    },
+    {
+      "idx": 99,
+      "mask": "099",
+      "cls": "a-vase",
+      "mesh_name": "099-a-vase",
+      "glb_name": "099-a-vase"
+    },
+    {
+      "idx": 104,
+      "mask": "104",
+      "cls": "a-tv-stand",
+      "mesh_name": "104-a-tv-stand",
+      "glb_name": "104-a-tv-stand"
+    },
+    {
+      "idx": 105,
+      "mask": "105",
+      "cls": "a-tv",
+      "mesh_name": "105-a-tv",
+      "glb_name": "105-a-tv"
+    }
+  ]
+}

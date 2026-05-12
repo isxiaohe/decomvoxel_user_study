@@ -1,0 +1,44 @@
+{
+  "scene_path": "replica/scan5/scene_meshes_world.glb",
+  "background": {
+    "mesh_name": "pointmap_world",
+    "glb_name": "pointmap_world"
+  },
+  "objects": [
+    {
+      "idx": 5,
+      "mask": "005",
+      "cls": "desk",
+      "mesh_name": "005-desk",
+      "glb_name": "005-desk"
+    },
+    {
+      "idx": 7,
+      "mask": "007",
+      "cls": "object",
+      "mesh_name": "007-object",
+      "glb_name": "007-object"
+    },
+    {
+      "idx": 29,
+      "mask": "029",
+      "cls": "display-screen",
+      "mesh_name": "029-display-screen",
+      "glb_name": "029-display-screen"
+    },
+    {
+      "idx": 35,
+      "mask": "035",
+      "cls": "ipad",
+      "mesh_name": "035-ipad",
+      "glb_name": "035-ipad"
+    },
+    {
+      "idx": 45,
+      "mask": "045",
+      "cls": "bolster",
+      "mesh_name": "045-bolster",
+      "glb_name": "045-bolster"
+    }
+  ]
+}

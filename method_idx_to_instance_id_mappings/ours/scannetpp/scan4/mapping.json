@@ -1,0 +1,114 @@
+{
+  "scene_path": "scannetpp/scan4/scene_combined.glb",
+  "background": null,
+  "objects": [
+    {
+      "idx": 17,
+      "mask": "017",
+      "mesh_name": "obj_017",
+      "glb_name": "geometry_0"
+    },
+    {
+      "idx": 21,
+      "mask": "021",
+      "mesh_name": "obj_021",
+      "glb_name": "geometry_1"
+    },
+    {
+      "idx": 28,
+      "mask": "028",
+      "mesh_name": "obj_028",
+      "glb_name": "geometry_2"
+    },
+    {
+      "idx": 29,
+      "mask": "029",
+      "mesh_name": "obj_029",
+      "glb_name": "geometry_3"
+    },
+    {
+      "idx": 42,
+      "mask": "042",
+      "mesh_name": "obj_042",
+      "glb_name": "geometry_4"
+    },
+    {
+      "idx": 49,
+      "mask": "049",
+      "mesh_name": "obj_049",
+      "glb_name": "geometry_5"
+    },
+    {
+      "idx": 50,
+      "mask": "050",
+      "mesh_name": "obj_050",
+      "glb_name": "geometry_6"
+    },
+    {
+      "idx": 52,
+      "mask": "052",
+      "mesh_name": "obj_052",
+      "glb_name": "geometry_7"
+    },
+    {
+      "idx": 56,
+      "mask": "056",
+      "mesh_name": "obj_056",
+      "glb_name": "geometry_8"
+    },
+    {
+      "idx": 58,
+      "mask": "058",
+      "mesh_name": "obj_058",
+      "glb_name": "geometry_9"
+    },
+    {
+      "idx": 59,
+      "mask": "059",
+      "mesh_name": "obj_059",
+      "glb_name": "geometry_10"
+    },
+    {
+      "idx": 60,
+      "mask": "060",
+      "mesh_name": "obj_060",
+      "glb_name": "geometry_11"
+    },
+    {
+      "idx": 63,
+      "mask": "063",
+      "mesh_name": "obj_063",
+      "glb_name": "geometry_12"
+    },
+    {
+      "idx": 66,
+      "mask": "066",
+      "mesh_name": "obj_066",
+      "glb_name": "geometry_13"
+    },
+    {
+      "idx": 69,
+      "mask": "069",
+      "mesh_name": "obj_069",
+      "glb_name": "geometry_14"
+    },
+    {
+      "idx": 70,
+      "mask": "070",
+      "mesh_name": "obj_070",
+      "glb_name": "geometry_15"
+    },
+    {
+      "idx": 71,
+      "mask": "071",
+      "mesh_name": "obj_071",
+      "glb_name": "geometry_16"
+    },
+    {
+      "idx": 72,
+      "mask": "072",
+      "mesh_name": "obj_072",
+      "glb_name": "geometry_17"
+    }
+  ]
+}

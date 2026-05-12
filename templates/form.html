@@ -31,32 +31,49 @@
         </p>
         
         <!-- extra media -->
-        <div class="container">
-          <div class="row">
-            {% for m in q.media %}
-              {% if m.type == "image" %}
-                <div class="col" style="text-align: center;">
-                  <img src="{{m.source}}" style="width: 300px; height: 300px; margin: 5px">
-                </div>
-              {% elif m.type == "video" %}
-                <div class="col" style="text-align: center;">
-                  <video style="width: 300px; height: 300px; margin: 5px" controls autoplay loop>
+        {% if q.media %}
+        <div class="container-fluid px-0">
+          <!-- first media item (GT) on top, centered -->
+          <div style="text-align: center; margin-bottom: 16px;">
+            {% set m = q.media[0] %}
+            <div style="font-weight: bold; margin-bottom: 4px;">{{ q.media_labels[0] }}</div>
+            {% if m.type == "image" %}
+              <img src="{{m.source}}" style="max-width: 260px; width: 100%;">
+            {% elif m.type == "video" %}
+              <video style="max-width: 260px; width: 100%;" controls autoplay loop>
+                <source src="{{m.source}}" type="video/mp4">
+              </video>
+            {% elif m.type == "point" %}
+              <iframe src="static/3dviewer.html?file=../{{m.source}}&point=true" scrolling="no" style="width: 260px; aspect-ratio: 1/1;"> </iframe>
+            {% elif m.type == "mesh" %}
+              <iframe src="static/3dviewer.html?file=../{{m.source}}&wire=true" scrolling="no" style="width: 260px; aspect-ratio: 1/1;"> </iframe>
+            {% endif %}
+          </div>
+          <!-- remaining media items in a grid -->
+          {% if q.media|length > 1 %}
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;">
+            {% for m in q.media[1:] %}
+              <div style="text-align: center;">
+                <div style="font-weight: bold; margin-bottom: 4px;">{{ q.media_labels[loop.index] }}</div>
+                {% if m.type == "image" %}
+                  <img src="{{m.source}}" style="width: 100%; display: block;">
+                {% elif m.type == "video" %}
+                  <video style="width: 100%; display: block;" controls autoplay loop>
                     <source src="{{m.source}}" type="video/mp4">
-                    Your browser does not support the video tag.
                   </video>
-                </div>
-              {% elif m.type == "point" %}
-                <div class="col" style="text-align: center;">
-                  <iframe src="static/3dviewer.html?file=../{{m.source}}&point=true" scrolling="no" style="width: 300px; aspect-ratio: 1/1; margin: 5px"> </iframe>
-                </div>
-              {% elif m.type == "mesh" %}
-                <div class="col" style="text-align: center;">
-                  <iframe src="static/3dviewer.html?file=../{{m.source}}&wire=true" scrolling="no" style="width: 300px; aspect-ratio: 1/1; margin: 5px"> </iframe>
-                </div>
-              {% endif %}
+                {% elif m.type == "placeholder" %}
+                  <div style="width: 100%; aspect-ratio: 4/3; background: #e0e0e0; display: flex; align-items: center; justify-content: center; color: #999;">N/A</div>
+                {% elif m.type == "point" %}
+                  <iframe src="static/3dviewer.html?file=../{{m.source}}&point=true" scrolling="no" style="max-width: 260px; width: 100%; aspect-ratio: 1/1;"> </iframe>
+                {% elif m.type == "mesh" %}
+                  <iframe src="static/3dviewer.html?file=../{{m.source}}&wire=true" scrolling="no" style="max-width: 260px; width: 100%; aspect-ratio: 1/1;"> </iframe>
+                {% endif %}
+              </div>
             {% endfor %}
           </div>
+          {% endif %}
         </div>
+        {% endif %}
 
 
         <!-- user input -->
@@ -82,11 +99,11 @@
             </ul>
           {% elif q.type == "matrix" %}
             <table class="table">
-              <thread>
+              <thead>
                 <tr>
                   <th> # </th>
                   <!-- manual ticks for range -->
-                  <th> 
+                  <th>
                     <div style="display: flex; justify-content: space-between;">
                       {% for i in range(q.min, q.max + 1, q.step) %}
                         <span> {{i}} </span>
@@ -94,12 +111,12 @@
                     </div>
                   </th>
                 </tr>
-              </thread>
+              </thead>
               <tbody>
                 {% for opt in q.options %}
                   <tr>
-                    <th scope="row"> {{opt}} </td>
-                    <td> <input type="range" class="form-range" name={{qid}} min={{q.min}} max={{q.max}} step={{q.step}} value={{q.min}}> </td>
+                    <th scope="row"> {{opt}} </th>
+                    <td> <input type="range" class="form-range" name="{{qid}}_{{opt}}" min={{q.min}} max={{q.max}} step={{q.step}} value={{ q.matrix_values.get(opt, q.min) if q.matrix_values is defined else q.min }}> </td>
                   </tr>
                 {% endfor %}
               </tbody>

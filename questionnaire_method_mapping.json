@@ -1,0 +1,98 @@
+{
+  "replica/scan1": {
+    "A": "ours",
+    "B": "mvsam3d",
+    "C": "shaper",
+    "D": "dprecon",
+    "E": "sam3d",
+    "F": "simrecon"
+  },
+  "replica/scan2": {
+    "A": "ours",
+    "B": "sam3d",
+    "C": "shaper",
+    "D": "dprecon",
+    "E": "simrecon",
+    "F": "mvsam3d"
+  },
+  "replica/scan3": {
+    "A": "ours",
+    "B": "mvsam3d",
+    "C": "shaper",
+    "D": "sam3d",
+    "E": "dprecon",
+    "F": "simrecon"
+  },
+  "replica/scan4": {
+    "A": "mvsam3d",
+    "B": "shaper",
+    "C": "ours",
+    "D": "dprecon",
+    "E": "simrecon",
+    "F": "sam3d"
+  },
+  "replica/scan5": {
+    "A": "mvsam3d",
+    "B": "ours",
+    "C": "shaper",
+    "D": "sam3d",
+    "E": "simrecon",
+    "F": "dprecon"
+  },
+  "replica/scan6": {
+    "A": "shaper",
+    "B": "mvsam3d",
+    "C": "sam3d",
+    "D": "ours",
+    "E": "dprecon",
+    "F": "simrecon"
+  },
+  "replica/scan7": {
+    "A": "simrecon",
+    "B": "mvsam3d",
+    "C": "ours",
+    "D": "sam3d",
+    "E": "shaper",
+    "F": "dprecon"
+  },
+  "replica/scan8": {
+    "A": "dprecon",
+    "B": "ours",
+    "C": "sam3d",
+    "D": "mvsam3d",
+    "E": "simrecon",
+    "F": "shaper"
+  },
+  "scannetpp/scan1": {
+    "A": "shaper",
+    "B": "mvsam3d",
+    "C": "dprecon",
+    "D": "ours",
+    "E": "simrecon",
+    "F": "sam3d"
+  },
+  "scannetpp/scan2": {
+    "A": "ours",
+    "B": "mvsam3d",
+    "C": "sam3d",
+    "D": "simrecon",
+    "E": "dprecon",
+    "F": "shaper"
+  },
+  "scannetpp/scan7": {
+    "A": "mvsam3d",
+    "B": "ours",
+    "C": "shaper",
+    "D": "dprecon",
+    "E": "sam3d",
+    "F": "simrecon"
+  },
+  "scannetpp/scan8": {
+    "A": "simrecon",
+    "B": "ours",
+    "C": "dprecon",
+    "D": "mvsam3d",
+    "E": "sam3d",
+    "F": "shaper"
+  }
+}

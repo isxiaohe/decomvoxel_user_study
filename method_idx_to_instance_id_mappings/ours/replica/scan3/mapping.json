@@ -1,0 +1,84 @@
+{
+  "scene_path": "replica/scan3/scene_combined.glb",
+  "background": null,
+  "objects": [
+    {
+      "idx": 3,
+      "mask": "003",
+      "mesh_name": "obj_003",
+      "glb_name": "geometry_0"
+    },
+    {
+      "idx": 4,
+      "mask": "004",
+      "mesh_name": "obj_004",
+      "glb_name": "geometry_1"
+    },
+    {
+      "idx": 5,
+      "mask": "005",
+      "mesh_name": "obj_005",
+      "glb_name": "geometry_2"
+    },
+    {
+      "idx": 6,
+      "mask": "006",
+      "mesh_name": "obj_006",
+      "glb_name": "geometry_3"
+    },
+    {
+      "idx": 7,
+      "mask": "007",
+      "mesh_name": "obj_007",
+      "glb_name": "geometry_4"
+    },
+    {
+      "idx": 9,
+      "mask": "009",
+      "mesh_name": "obj_009",
+      "glb_name": "geometry_5"
+    },
+    {
+      "idx": 11,
+      "mask": "011",
+      "mesh_name": "obj_011",
+      "glb_name": "geometry_6"
+    },
+    {
+      "idx": 12,
+      "mask": "012",
+      "mesh_name": "obj_012",
+      "glb_name": "geometry_7"
+    },
+    {
+      "idx": 13,
+      "mask": "013",
+      "mesh_name": "obj_013",
+      "glb_name": "geometry_8"
+    },
+    {
+      "idx": 14,
+      "mask": "014",
+      "mesh_name": "obj_014",
+      "glb_name": "geometry_9"
+    },
+    {
+      "idx": 17,
+      "mask": "017",
+      "mesh_name": "obj_017",
+      "glb_name": "geometry_10"
+    },
+    {
+      "idx": 18,
+      "mask": "018",
+      "mesh_name": "obj_018",
+      "glb_name": "geometry_11"
+    },
+    {
+      "idx": 48,
+      "mask": "048",
+      "mesh_name": "obj_048",
+      "glb_name": "geometry_12"
+    }
+  ]
+}

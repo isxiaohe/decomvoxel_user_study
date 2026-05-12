@@ -1,0 +1,100 @@
+{
+  "scene_path": "replica/scan8/result_multiobj_merged_scene_inverse.glb",
+  "background": {
+    "mesh_name": "da3_geometry_0",
+    "glb_name": "geometry_0"
+  },
+  "objects": [
+    {
+      "idx": 0,
+      "mask": "002",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_0_002-chair",
+      "glb_name": "result_merged_scene_inverse.glb"
+    },
+    {
+      "idx": 1,
+      "mask": "003",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_1_003-chair",
+      "glb_name": "result_merged_scene_inverse.glb_1"
+    },
+    {
+      "idx": 2,
+      "mask": "010",
+      "cls": "table",
+      "mesh_name": "sam3d_object_2_010-table",
+      "glb_name": "result_merged_scene_inverse.glb_2"
+    },
+    {
+      "idx": 3,
+      "mask": "012",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_3_012-chair",
+      "glb_name": "result_merged_scene_inverse.glb_3"
+    },
+    {
+      "idx": 4,
+      "mask": "013",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_4_013-chair",
+      "glb_name": "result_merged_scene_inverse.glb_4"
+    },
+    {
+      "idx": 5,
+      "mask": "014",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_5_014-chair",
+      "glb_name": "result_merged_scene_inverse.glb_5"
+    },
+    {
+      "idx": 6,
+      "mask": "015",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_6_015-chair",
+      "glb_name": "result_merged_scene_inverse.glb_6"
+    },
+    {
+      "idx": 7,
+      "mask": "017",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_7_017-chair",
+      "glb_name": "result_merged_scene_inverse.glb_7"
+    },
+    {
+      "idx": 8,
+      "mask": "019",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_8_019-chair",
+      "glb_name": "result_merged_scene_inverse.glb_8"
+    },
+    {
+      "idx": 9,
+      "mask": "020",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_9_020-chair",
+      "glb_name": "result_merged_scene_inverse.glb_9"
+    },
+    {
+      "idx": 10,
+      "mask": "031",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_10_031-chair",
+      "glb_name": "result_merged_scene_inverse.glb_10"
+    },
+    {
+      "idx": 11,
+      "mask": "049",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_11_049-chair",
+      "glb_name": "result_merged_scene_inverse.glb_11"
+    },
+    {
+      "idx": 12,
+      "mask": "069",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_12_069-chair",
+      "glb_name": "result_merged_scene_inverse.glb_12"
+    }
+  ]
+}

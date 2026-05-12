@@ -1,0 +1,93 @@
+{
+  "scene_path": "replica/scan3/result_multiobj_merged_scene_inverse.glb",
+  "background": {
+    "mesh_name": "da3_geometry_0",
+    "glb_name": "geometry_0"
+  },
+  "objects": [
+    {
+      "idx": 0,
+      "mask": "003",
+      "cls": "dining-chair",
+      "mesh_name": "sam3d_object_0_003-dining-chair",
+      "glb_name": "result_merged_scene_inverse.glb"
+    },
+    {
+      "idx": 1,
+      "mask": "004",
+      "cls": "cabinet",
+      "mesh_name": "sam3d_object_1_004-cabinet",
+      "glb_name": "result_merged_scene_inverse.glb_1"
+    },
+    {
+      "idx": 2,
+      "mask": "005",
+      "cls": "table",
+      "mesh_name": "sam3d_object_2_005-table",
+      "glb_name": "result_merged_scene_inverse.glb_2"
+    },
+    {
+      "idx": 3,
+      "mask": "006",
+      "cls": "dining-chair",
+      "mesh_name": "sam3d_object_3_006-dining-chair",
+      "glb_name": "result_merged_scene_inverse.glb_3"
+    },
+    {
+      "idx": 4,
+      "mask": "007",
+      "cls": "dining-chair",
+      "mesh_name": "sam3d_object_4_007-dining-chair",
+      "glb_name": "result_merged_scene_inverse.glb_4"
+    },
+    {
+      "idx": 5,
+      "mask": "009",
+      "cls": "dining-chair",
+      "mesh_name": "sam3d_object_5_009-dining-chair",
+      "glb_name": "result_merged_scene_inverse.glb_5"
+    },
+    {
+      "idx": 6,
+      "mask": "011",
+      "cls": "dining-chair",
+      "mesh_name": "sam3d_object_6_011-dining-chair",
+      "glb_name": "result_merged_scene_inverse.glb_6"
+    },
+    {
+      "idx": 7,
+      "mask": "012",
+      "cls": "dining-chair",
+      "mesh_name": "sam3d_object_7_012-dining-chair",
+      "glb_name": "result_merged_scene_inverse.glb_7"
+    },
+    {
+      "idx": 8,
+      "mask": "013",
+      "cls": "dining-chair",
+      "mesh_name": "sam3d_object_8_013-dining-chair",
+      "glb_name": "result_merged_scene_inverse.glb_8"
+    },
+    {
+      "idx": 9,
+      "mask": "014",
+      "cls": "plant",
+      "mesh_name": "sam3d_object_9_014-plant",
+      "glb_name": "result_merged_scene_inverse.glb_9"
+    },
+    {
+      "idx": 10,
+      "mask": "017",
+      "cls": "porcelain-vase",
+      "mesh_name": "sam3d_object_10_017-porcelain-vase",
+      "glb_name": "result_merged_scene_inverse.glb_10"
+    },
+    {
+      "idx": 11,
+      "mask": "048",
+      "cls": "dining-chair",
+      "mesh_name": "sam3d_object_11_048-dining-chair",
+      "glb_name": "result_merged_scene_inverse.glb_11"
+    }
+  ]
+}

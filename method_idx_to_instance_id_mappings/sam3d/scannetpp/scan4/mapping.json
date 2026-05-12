@@ -1,0 +1,79 @@
+{
+  "scene_path": "scannetpp/scan4/scene_meshes_world.glb",
+  "background": {
+    "mesh_name": "pointmap_world",
+    "glb_name": "pointmap_world"
+  },
+  "objects": [
+    {
+      "idx": 21,
+      "mask": "021",
+      "cls": "a-trash-bin",
+      "mesh_name": "021-a-trash-bin",
+      "glb_name": "021-a-trash-bin"
+    },
+    {
+      "idx": 28,
+      "mask": "028",
+      "cls": "a-box",
+      "mesh_name": "028-a-box",
+      "glb_name": "028-a-box"
+    },
+    {
+      "idx": 29,
+      "mask": "029",
+      "cls": "a-object",
+      "mesh_name": "029-a-object",
+      "glb_name": "029-a-object"
+    },
+    {
+      "idx": 42,
+      "mask": "042",
+      "cls": "a-shelf",
+      "mesh_name": "042-a-shelf",
+      "glb_name": "042-a-shelf"
+    },
+    {
+      "idx": 52,
+      "mask": "052",
+      "cls": "a-tea-box",
+      "mesh_name": "052-a-tea-box",
+      "glb_name": "052-a-tea-box"
+    },
+    {
+      "idx": 58,
+      "mask": "058",
+      "cls": "a-fire-extinguisher",
+      "mesh_name": "058-a-fire-extinguisher",
+      "glb_name": "058-a-fire-extinguisher"
+    },
+    {
+      "idx": 59,
+      "mask": "059",
+      "cls": "a-bottle",
+      "mesh_name": "059-a-bottle",
+      "glb_name": "059-a-bottle"
+    },
+    {
+      "idx": 60,
+      "mask": "060",
+      "cls": "a-object",
+      "mesh_name": "060-a-object",
+      "glb_name": "060-a-object"
+    },
+    {
+      "idx": 63,
+      "mask": "063",
+      "cls": "a-kettle",
+      "mesh_name": "063-a-kettle",
+      "glb_name": "063-a-kettle"
+    },
+    {
+      "idx": 72,
+      "mask": "072",
+      "cls": "a-kettle",
+      "mesh_name": "072-a-kettle",
+      "glb_name": "072-a-kettle"
+    }
+  ]
+}

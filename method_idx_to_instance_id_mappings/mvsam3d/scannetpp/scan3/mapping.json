@@ -1,0 +1,121 @@
+{
+  "scene_path": "scannetpp/scan3/result_multiobj_merged_scene_inverse.glb",
+  "background": {
+    "mesh_name": "da3_geometry_0",
+    "glb_name": "geometry_0"
+  },
+  "objects": [
+    {
+      "idx": 0,
+      "mask": "001",
+      "cls": "a-chair",
+      "mesh_name": "sam3d_object_0_001-a-chair",
+      "glb_name": "result_merged_scene_inverse.glb"
+    },
+    {
+      "idx": 1,
+      "mask": "004",
+      "cls": "a-table",
+      "mesh_name": "sam3d_object_1_004-a-table",
+      "glb_name": "result_merged_scene_inverse.glb_1"
+    },
+    {
+      "idx": 2,
+      "mask": "008",
+      "cls": "a-storage-cabinet",
+      "mesh_name": "sam3d_object_2_008-a-storage-cabinet",
+      "glb_name": "result_merged_scene_inverse.glb_2"
+    },
+    {
+      "idx": 3,
+      "mask": "010",
+      "cls": "a-chair",
+      "mesh_name": "sam3d_object_3_010-a-chair",
+      "glb_name": "result_merged_scene_inverse.glb_3"
+    },
+    {
+      "idx": 4,
+      "mask": "011",
+      "cls": "a-cabinet",
+      "mesh_name": "sam3d_object_4_011-a-cabinet",
+      "glb_name": "result_merged_scene_inverse.glb_4"
+    },
+    {
+      "idx": 5,
+      "mask": "012",
+      "cls": "a-sofa",
+      "mesh_name": "sam3d_object_5_012-a-sofa",
+      "glb_name": "result_merged_scene_inverse.glb_5"
+    },
+    {
+      "idx": 6,
+      "mask": "013",
+      "cls": "a-chair",
+      "mesh_name": "sam3d_object_6_013-a-chair",
+      "glb_name": "result_merged_scene_inverse.glb_6"
+    },
+    {
+      "idx": 7,
+      "mask": "014",
+      "cls": "a-chair",
+      "mesh_name": "sam3d_object_7_014-a-chair",
+      "glb_name": "result_merged_scene_inverse.glb_7"
+    },
+    {
+      "idx": 8,
+      "mask": "015",
+      "cls": "a-chair",
+      "mesh_name": "sam3d_object_8_015-a-chair",
+      "glb_name": "result_merged_scene_inverse.glb_8"
+    },
+    {
+      "idx": 9,
+      "mask": "017",
+      "cls": "a-chair",
+      "mesh_name": "sam3d_object_9_017-a-chair",
+      "glb_name": "result_merged_scene_inverse.glb_9"
+    },
+    {
+      "idx": 10,
+      "mask": "020",
+      "cls": "a-bookshelf",
+      "mesh_name": "sam3d_object_10_020-a-bookshelf",
+      "glb_name": "result_merged_scene_inverse.glb_10"
+    },
+    {
+      "idx": 11,
+      "mask": "039",
+      "cls": "a-table",
+      "mesh_name": "sam3d_object_11_039-a-table",
+      "glb_name": "result_merged_scene_inverse.glb_11"
+    },
+    {
+      "idx": 12,
+      "mask": "041",
+      "cls": "a-printer",
+      "mesh_name": "sam3d_object_12_041-a-printer",
+      "glb_name": "result_merged_scene_inverse.glb_12"
+    },
+    {
+      "idx": 13,
+      "mask": "042",
+      "cls": "a-printer",
+      "mesh_name": "sam3d_object_13_042-a-printer",
+      "glb_name": "result_merged_scene_inverse.glb_13"
+    },
+    {
+      "idx": 14,
+      "mask": "050",
+      "cls": "a-table",
+      "mesh_name": "sam3d_object_14_050-a-table",
+      "glb_name": "result_merged_scene_inverse.glb_14"
+    },
+    {
+      "idx": 15,
+      "mask": "057",
+      "cls": "a-tv",
+      "mesh_name": "sam3d_object_15_057-a-tv",
+      "glb_name": "result_merged_scene_inverse.glb_15"
+    }
+  ]
+}

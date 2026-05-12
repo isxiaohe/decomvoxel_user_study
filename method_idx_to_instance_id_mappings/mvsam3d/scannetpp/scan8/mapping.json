@@ -1,0 +1,121 @@
+{
+  "scene_path": "scannetpp/scan8/result_multiobj_merged_scene_inverse.glb",
+  "background": {
+    "mesh_name": "da3_geometry_0",
+    "glb_name": "geometry_0"
+  },
+  "objects": [
+    {
+      "idx": 0,
+      "mask": "016",
+      "cls": "a-trash-can",
+      "mesh_name": "sam3d_object_0_016-a-trash-can",
+      "glb_name": "result_merged_scene_inverse.glb"
+    },
+    {
+      "idx": 1,
+      "mask": "018",
+      "cls": "a-chair",
+      "mesh_name": "sam3d_object_1_018-a-chair",
+      "glb_name": "result_merged_scene_inverse.glb_1"
+    },
+    {
+      "idx": 2,
+      "mask": "019",
+      "cls": "a-chair",
+      "mesh_name": "sam3d_object_2_019-a-chair",
+      "glb_name": "result_merged_scene_inverse.glb_2"
+    },
+    {
+      "idx": 3,
+      "mask": "020",
+      "cls": "a-chair",
+      "mesh_name": "sam3d_object_3_020-a-chair",
+      "glb_name": "result_merged_scene_inverse.glb_3"
+    },
+    {
+      "idx": 4,
+      "mask": "024",
+      "cls": "a-laptop",
+      "mesh_name": "sam3d_object_4_024-a-laptop",
+      "glb_name": "result_merged_scene_inverse.glb_4"
+    },
+    {
+      "idx": 5,
+      "mask": "030",
+      "cls": "a-bottle",
+      "mesh_name": "sam3d_object_5_030-a-bottle",
+      "glb_name": "result_merged_scene_inverse.glb_5"
+    },
+    {
+      "idx": 6,
+      "mask": "032",
+      "cls": "a-backpack",
+      "mesh_name": "sam3d_object_6_032-a-backpack",
+      "glb_name": "result_merged_scene_inverse.glb_6"
+    },
+    {
+      "idx": 7,
+      "mask": "035",
+      "cls": "a-chair",
+      "mesh_name": "sam3d_object_7_035-a-chair",
+      "glb_name": "result_merged_scene_inverse.glb_7"
+    },
+    {
+      "idx": 8,
+      "mask": "041",
+      "cls": "a-table",
+      "mesh_name": "sam3d_object_8_041-a-table",
+      "glb_name": "result_merged_scene_inverse.glb_8"
+    },
+    {
+      "idx": 9,
+      "mask": "052",
+      "cls": "a-pedestal-fan",
+      "mesh_name": "sam3d_object_9_052-a-pedestal-fan",
+      "glb_name": "result_merged_scene_inverse.glb_9"
+    },
+    {
+      "idx": 10,
+      "mask": "059",
+      "cls": "a-trash-can",
+      "mesh_name": "sam3d_object_10_059-a-trash-can",
+      "glb_name": "result_merged_scene_inverse.glb_10"
+    },
+    {
+      "idx": 11,
+      "mask": "062",
+      "cls": "a-box",
+      "mesh_name": "sam3d_object_11_062-a-box",
+      "glb_name": "result_merged_scene_inverse.glb_11"
+    },
+    {
+      "idx": 12,
+      "mask": "065",
+      "cls": "a-watering-can",
+      "mesh_name": "sam3d_object_12_065-a-watering-can",
+      "glb_name": "result_merged_scene_inverse.glb_12"
+    },
+    {
+      "idx": 13,
+      "mask": "066",
+      "cls": "a-tv",
+      "mesh_name": "sam3d_object_13_066-a-tv",
+      "glb_name": "result_merged_scene_inverse.glb_13"
+    },
+    {
+      "idx": 14,
+      "mask": "067",
+      "cls": "a-cabinet",
+      "mesh_name": "sam3d_object_14_067-a-cabinet",
+      "glb_name": "result_merged_scene_inverse.glb_14"
+    },
+    {
+      "idx": 15,
+      "mask": "069",
+      "cls": "a-easel",
+      "mesh_name": "sam3d_object_15_069-a-easel",
+      "glb_name": "result_merged_scene_inverse.glb_15"
+    }
+  ]
+}

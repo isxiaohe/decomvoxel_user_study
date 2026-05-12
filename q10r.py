@@ -166,23 +166,35 @@ def questionnaire(slug):
     if request.method == 'GET':
         return render_template(template, questionnaire=data, slug=slug)
     else:
-        submissions = defaultdict(lambda: tuple(None, None))
+        submissions = defaultdict(list)
         form = request.form
         for name, values in form.lists():
             if name == 'submit' or name.endswith('.other'):
                 continue
             valid = name.startswith('q')
+            n = None
+            opt = None
             if valid:
                 try:
-                    n = int(name[1:None])
+                    rest = name[1:]
+                    parts = rest.split('_', 1)
+                    n = int(parts[0])
+                    if len(parts) > 1:
+                        opt = parts[1]
                 except ValueError:
                     valid = False
             if not valid:
                 app.logger.info('invalid parameter: %s', name)
                 return "invalid submission parameters", 400
-            submissions[n] = list(filter(any,
-                ((s.strip(), form.get('%s.%s.other' % (name, s.strip())))
-                 for s in values)))
+            if opt is not None:
+                # matrix type: q{n}_{opt} format, one value per option
+                val = values[0].strip() if values else ''
+                submissions[n].append((opt, val, form.get('%s.%s.other' % (name, val))))
+            else:
+                # other types: q{n} format, multiple values
+                submissions[n] = list(filter(any,
+                    ((s.strip(), form.get('%s.%s.other' % (name, s.strip())))
+                     for s in values)))
 
         error = False
         errormsgs = data['messages']['error']
@@ -194,19 +206,28 @@ def questionnaire(slug):
             s = submissions.get(i, [])
             required = q.get('required')
             other_opt = q.get('other_option')
-            values = list(v[0] for v in s)
-            
+            is_matrix = q.get('type') == 'matrix'
+
+            if is_matrix:
+                # matrix: [(opt, val, other), ...]
+                values = [v[1] for v in s]
+                q['matrix_values'] = {v[0]: v[1] for v in s}
+            else:
+                # other: [(val, other), ...]
+                values = list(v[0] for v in s)
+
             # empty required field error
             empty_required = bool(required) and not any(values)
             # empty "other" field error
-            empty_other = (bool(other_opt) and any(True for v, o in s if v == other_opt and not o))
-            
+            empty_other = (not is_matrix and bool(other_opt)
+                           and any(True for v, o in s if v == other_opt and not o))
+
             if empty_required or empty_other:
                 q['error'] = errormsgs['required']
             if values:
                 q['value'] = values[0]
                 q['values'] = values
-            if other_opt:
+            if not is_matrix and other_opt:
                 other_vals = list(filter(None, (o for v, o in s if v == other_opt)))
                 if other_vals:
                     q['other_value'] = other_vals[0]

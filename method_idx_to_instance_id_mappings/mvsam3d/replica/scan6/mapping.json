@@ -1,0 +1,93 @@
+{
+  "scene_path": "replica/scan6/result_multiobj_merged_scene_inverse.glb",
+  "background": {
+    "mesh_name": "da3_geometry_0",
+    "glb_name": "geometry_0"
+  },
+  "objects": [
+    {
+      "idx": 0,
+      "mask": "032",
+      "cls": "object",
+      "mesh_name": "sam3d_object_0_032-object",
+      "glb_name": "result_merged_scene_inverse.glb"
+    },
+    {
+      "idx": 1,
+      "mask": "038",
+      "cls": "object",
+      "mesh_name": "sam3d_object_1_038-object",
+      "glb_name": "result_merged_scene_inverse.glb_1"
+    },
+    {
+      "idx": 2,
+      "mask": "041",
+      "cls": "object",
+      "mesh_name": "sam3d_object_2_041-object",
+      "glb_name": "result_merged_scene_inverse.glb_2"
+    },
+    {
+      "idx": 3,
+      "mask": "043",
+      "cls": "object",
+      "mesh_name": "sam3d_object_3_043-object",
+      "glb_name": "result_merged_scene_inverse.glb_3"
+    },
+    {
+      "idx": 4,
+      "mask": "044",
+      "cls": "object",
+      "mesh_name": "sam3d_object_4_044-object",
+      "glb_name": "result_merged_scene_inverse.glb_4"
+    },
+    {
+      "idx": 5,
+      "mask": "051",
+      "cls": "object",
+      "mesh_name": "sam3d_object_5_051-object",
+      "glb_name": "result_merged_scene_inverse.glb_5"
+    },
+    {
+      "idx": 6,
+      "mask": "058",
+      "cls": "object",
+      "mesh_name": "sam3d_object_6_058-object",
+      "glb_name": "result_merged_scene_inverse.glb_6"
+    },
+    {
+      "idx": 7,
+      "mask": "065",
+      "cls": "object",
+      "mesh_name": "sam3d_object_7_065-object",
+      "glb_name": "result_merged_scene_inverse.glb_7"
+    },
+    {
+      "idx": 8,
+      "mask": "075",
+      "cls": "object",
+      "mesh_name": "sam3d_object_8_075-object",
+      "glb_name": "result_merged_scene_inverse.glb_8"
+    },
+    {
+      "idx": 9,
+      "mask": "080",
+      "cls": "object",
+      "mesh_name": "sam3d_object_9_080-object",
+      "glb_name": "result_merged_scene_inverse.glb_9"
+    },
+    {
+      "idx": 10,
+      "mask": "090",
+      "cls": "object",
+      "mesh_name": "sam3d_object_10_090-object",
+      "glb_name": "result_merged_scene_inverse.glb_10"
+    },
+    {
+      "idx": 11,
+      "mask": "093",
+      "cls": "object",
+      "mesh_name": "sam3d_object_11_093-object",
+      "glb_name": "result_merged_scene_inverse.glb_11"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "scene_path": "replica/scan5/result_multiobj_merged_scene_inverse.glb",
+  "background": {
+    "mesh_name": "da3_geometry_0",
+    "glb_name": "geometry_0"
+  },
+  "objects": [
+    {
+      "idx": 0,
+      "mask": "005",
+      "cls": "desk",
+      "mesh_name": "sam3d_object_0_005-desk",
+      "glb_name": "result_merged_scene_inverse.glb"
+    },
+    {
+      "idx": 1,
+      "mask": "008",
+      "cls": "trash-can",
+      "mesh_name": "sam3d_object_1_008-trash-can",
+      "glb_name": "result_merged_scene_inverse.glb_1"
+    },
+    {
+      "idx": 2,
+      "mask": "023",
+      "cls": "trash-can",
+      "mesh_name": "sam3d_object_2_023-trash-can",
+      "glb_name": "result_merged_scene_inverse.glb_2"
+    },
+    {
+      "idx": 3,
+      "mask": "029",
+      "cls": "display-screen",
+      "mesh_name": "sam3d_object_3_029-display-screen",
+      "glb_name": "result_merged_scene_inverse.glb_3"
+    },
+    {
+      "idx": 4,
+      "mask": "035",
+      "cls": "ipad",
+      "mesh_name": "sam3d_object_4_035-ipad",
+      "glb_name": "result_merged_scene_inverse.glb_4"
+    },
+    {
+      "idx": 5,
+      "mask": "040",
+      "cls": "chair",
+      "mesh_name": "sam3d_object_5_040-chair",
+      "glb_name": "result_merged_scene_inverse.glb_5"
+    },
+    {
+      "idx": 6,
+      "mask": "044",
+      "cls": "bolster",
+      "mesh_name": "sam3d_object_6_044-bolster",
+      "glb_name": "result_merged_scene_inverse.glb_6"
+    },
+    {
+      "idx": 7,
+      "mask": "045",
+      "cls": "bolster",
+      "mesh_name": "sam3d_object_7_045-bolster",
+      "glb_name": "result_merged_scene_inverse.glb_7"
+    }
+  ]
+}
