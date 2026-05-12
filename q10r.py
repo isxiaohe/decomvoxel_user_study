@@ -317,18 +317,18 @@ def study():
             q['rank_labels'] = rank_labels
 
         combined = {
-            'title': '3D Reconstruction Quality Study',
+            'title': '三维重建质量评估',
             'comment': [
-                'Thank you for participating in this study!',
-                'You will evaluate a random subset of reconstruction results.',
-                'For each question, the first video/image is Ground Truth. '
-                'Rank the methods from 1 (best) to N (worst).'
+                '感谢您参与本次评估！',
+                '您将评估一组随机抽取的重建结果。',
+                '每道题的第一个视频/图片为真实参考（Ground Truth）。'
+                '请将各方法从 1（最好）排到 N（最差）。'
             ],
             'questions': questions,
-            'submit': 'Submit',
+            'submit': '提交',
             'messages': {
-                'error': {'required': 'Field is required'},
-                'success': 'Thank you! Your form has been submitted!'
+                'error': {'required': '此项为必填'},
+                'success': '感谢您的参与！您的回答已提交。'
             }
         }
 
@@ -406,8 +406,7 @@ def study():
                              and len(set(rv)) == rank_count
                              and all(1 <= r <= rank_count for r in rv))
                     if not valid:
-                        q['error'] = ('Assign a unique rank (1-{}) '
-                                      'to each method'.format(rank_count))
+                        q['error'] = ('请为每个方法分配唯一的排名（1-{}）'.format(rank_count))
                         error = True
 
             elif q.get('type') == 'matrix':
@@ -415,23 +414,23 @@ def study():
                 q['matrix_values'] = {v[0]: v[1] for v in s}
                 required = q.get('required')
                 if bool(required) and not any(values):
-                    q['error'] = 'Field is required'
+                    q['error'] = '此项为必填'
                     error = True
 
         if error:
             combined = {
-                'title': '3D Reconstruction Quality Study',
+                'title': '三维重建质量评估',
                 'comment': [
-                    'Thank you for participating in this study!',
-                    'You will evaluate a random subset of reconstruction results.',
-                    'For each question, the first video/image is Ground Truth. '
-                    'Rank the methods from 1 (best) to N (worst).'
+                    '感谢您参与本次评估！',
+                    '您将评估一组随机抽取的重建结果。',
+                    '每道题的第一个视频/图片为真实参考（Ground Truth）。'
+                    '请将各方法从 1（最好）排到 N（最差）。'
                 ],
                 'questions': questions,
-                'submit': 'Submit',
+                'submit': '提交',
                 'messages': {
-                    'error': {'required': 'Field is required'},
-                    'success': 'Thank you! Your form has been submitted!'
+                    'error': {'required': '此项为必填'},
+                    'success': '感谢您的参与！您的回答已提交。'
                 }
             }
             return render_template('questionnaire.html', questionnaire=combined,
@@ -483,7 +482,7 @@ def study():
         session.pop('study_selection', None)
 
         return render_template("success.html",
-                               message="Thank you! Your form has been submitted!")
+                               message="感谢您的参与！您的回答已提交。")
 
 
 @q10r.route('/study/results')
