@@ -121,17 +121,66 @@
                 {% endfor %}
               </tbody>
             </table>
+          {% elif q.type == "ranking" %}
+            <p style="text-align: center; font-weight: bold;">
+              Rank each method: 1 = best, {{ q.rank_count }} = worst
+            </p>
+            {% if q.error %}
+            <p class="text-danger" style="text-align: center;">{{ q.error }}</p>
+            {% endif %}
+            <table class="table">
+              <thead>
+                <tr><th style="text-align:center;">Method</th><th style="text-align:center;">Rank</th></tr>
+              </thead>
+              <tbody>
+                {% set rv = q.get('rank_values') or {} %}
+                {% for label in q.rank_labels %}
+                <tr>
+                  <th scope="row" style="text-align:center; font-size:1.2em;">{{ label }}</th>
+                  <td style="text-align:center;">
+                    <select name="{{ qid }}_{{ label }}" class="form-select form-select-sm" style="width:auto; margin:auto;">
+                      <option value="">--</option>
+                      {% for r in range(1, q.rank_count + 1) %}
+                      <option value="{{ r }}" {{ "selected" if rv.get(label) == r else "" }}>
+                        {{ r }}{% if r == 1 %} (Best){% elif r == q.rank_count %} (Worst){% endif %}
+                      </option>
+                      {% endfor %}
+                    </select>
+                  </td>
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
           {% endif %}
         </div>
       </div>
 
     </div>
   {% endfor %}
-  <!-- disable video interaction -->
+  <!-- disable video interaction + enforce unique ranks -->
   <script>
   document.querySelectorAll('.card video').forEach(v => {
     v.controls = false;
     v.style.pointerEvents = 'none';
+  });
+
+  document.querySelectorAll('.card').forEach(card => {
+    const selects = card.querySelectorAll('select[name^="q"]');
+    if (selects.length === 0) return;
+
+    function updateDisabled() {
+      const taken = new Set();
+      selects.forEach(s => { if (s.value) taken.add(s.value); });
+      selects.forEach(s => {
+        s.querySelectorAll('option').forEach(o => {
+          if (!o.value) return;
+          o.disabled = (taken.has(o.value) && s.value !== o.value);
+        });
+      });
+    }
+
+    selects.forEach(s => s.addEventListener('change', updateDisabled));
+    updateDisabled();
   });
   </script>
   <!-- submit button -->

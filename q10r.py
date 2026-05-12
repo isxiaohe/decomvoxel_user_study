@@ -264,6 +264,16 @@ def _extract_method_mapping(question):
     return mapping
 
 
+ALL_METHODS = {'ours', 'mvsam3d', 'shaper', 'dprecon', 'sam3d', 'simrecon'}
+
+
+def _rank_to_score(rank, total):
+    """Convert rank (1=best) to score uniformly distributed in [1, 5]."""
+    if total <= 1:
+        return 5.0
+    return round(1 + (total - rank) * 4.0 / (total - 1), 2)
+
+
 @q10r.route('/study', methods=['GET', 'POST'])
 def study():
     if request.method == 'GET':
@@ -294,13 +304,25 @@ def study():
 
         session['study_selection'] = selection
 
+        # Convert to ranking type
+        for q in questions:
+            q['type'] = 'ranking'
+            mm = _extract_method_mapping(q)
+            rank_labels = []
+            for i, m in enumerate(q['media'][1:]):
+                label = q['media_labels'][i + 1]
+                if label in mm:
+                    rank_labels.append(label)
+            q['rank_count'] = len(rank_labels)
+            q['rank_labels'] = rank_labels
+
         combined = {
             'title': '3D Reconstruction Quality Study',
             'comment': [
                 'Thank you for participating in this study!',
                 'You will evaluate a random subset of reconstruction results.',
                 'For each question, the first video/image is Ground Truth. '
-                'Rate each method from 1 (worst) to 5 (best).'
+                'Rank the methods from 1 (best) to N (worst).'
             ],
             'questions': questions,
             'submit': 'Submit',
@@ -331,6 +353,18 @@ def study():
                 questions.append(deepcopy(
                     object_data['questions'][sel['original_index']]))
 
+        # Convert to ranking type (same as GET handler)
+        for q in questions:
+            q['type'] = 'ranking'
+            mm = _extract_method_mapping(q)
+            rank_labels = []
+            for i, m in enumerate(q['media'][1:]):
+                label = q['media_labels'][i + 1]
+                if label in mm:
+                    rank_labels.append(label)
+            q['rank_count'] = len(rank_labels)
+            q['rank_labels'] = rank_labels
+
         # Parse form submissions
         submissions = defaultdict(list)
         form = request.form
@@ -356,28 +390,33 @@ def study():
 
         # Validate required fields
         error = False
-        errormsg = 'Field is required'
 
         for i, q in enumerate(questions):
             s = submissions.get(i, [])
-            is_matrix = q.get('type') == 'matrix'
 
-            if is_matrix:
+            if q.get('type') == 'ranking':
+                ranks = {v[0]: int(v[1]) for v in s if v[1]}
+                q['rank_values'] = ranks
+                rank_count = q.get('rank_count', 0)
+                required = q.get('required')
+
+                if required:
+                    rv = list(ranks.values())
+                    valid = (len(ranks) == rank_count
+                             and len(set(rv)) == rank_count
+                             and all(1 <= r <= rank_count for r in rv))
+                    if not valid:
+                        q['error'] = ('Assign a unique rank (1-{}) '
+                                      'to each method'.format(rank_count))
+                        error = True
+
+            elif q.get('type') == 'matrix':
                 values = [v[1] for v in s]
                 q['matrix_values'] = {v[0]: v[1] for v in s}
-            else:
-                values = [v[0] for v in s]
-
-            required = q.get('required')
-            empty_required = bool(required) and not any(values)
-
-            if empty_required:
-                q['error'] = errormsg
-            if values and not is_matrix:
-                q['value'] = values[0]
-                q['values'] = values
-
-            error = error or empty_required
+                required = q.get('required')
+                if bool(required) and not any(values):
+                    q['error'] = 'Field is required'
+                    error = True
 
         if error:
             combined = {
@@ -386,7 +425,7 @@ def study():
                     'Thank you for participating in this study!',
                     'You will evaluate a random subset of reconstruction results.',
                     'For each question, the first video/image is Ground Truth. '
-                    'Rate each method from 1 (worst) to 5 (best).'
+                    'Rank the methods from 1 (best) to N (worst).'
                 ],
                 'questions': questions,
                 'submit': 'Submit',
@@ -407,13 +446,28 @@ def study():
             q = questions[i]
             method_mapping = _extract_method_mapping(q)
             s = submissions.get(i, [])
-            answers = {v[0]: v[1] for v in s}
 
             entry = {
                 'label': q.get('label', ''),
                 'method_mapping': method_mapping,
-                'answers': answers
             }
+
+            if q.get('type') == 'ranking':
+                ranks = {v[0]: int(v[1]) for v in s if v[1]}
+                rank_count = q.get('rank_count', 0)
+                scores = {}
+                for label, rank in ranks.items():
+                    method = method_mapping.get(label, label)
+                    scores[method] = _rank_to_score(rank, rank_count)
+                # Missing methods get score 1
+                for method in ALL_METHODS:
+                    if method not in scores:
+                        scores[method] = 1.0
+                entry['ranks'] = {method_mapping.get(l, l): r
+                                 for l, r in ranks.items()}
+                entry['scores'] = scores
+            else:
+                entry['answers'] = {v[0]: v[1] for v in s}
 
             if sel['source'] == 'user_study':
                 scene_results.append(entry)
@@ -457,20 +511,28 @@ def study_results():
     for dt, data in submissions:
         for q in data.get('scene_questions', []):
             mapping = q.get('method_mapping', {})
-            for label, score in q.get('answers', {}).items():
-                method = mapping.get(label, label)
-                scene_agg[method]['rating'].append(int(score))
+            if 'scores' in q:
+                for method, score in q['scores'].items():
+                    scene_agg[method]['rating'].append(float(score))
+            else:
+                for label, score in q.get('answers', {}).items():
+                    method = mapping.get(label, label)
+                    scene_agg[method]['rating'].append(float(score))
 
         for q in data.get('object_questions', []):
             mapping = q.get('method_mapping', {})
             is_geo = q.get('label', '').startswith('geo')
             agg = object_geo_agg if is_geo else object_color_agg
-            for opt, score in q.get('answers', {}).items():
-                parts = opt.split(' ', 1)
-                letter = parts[0]
-                metric = parts[1] if len(parts) > 1 else opt
-                method = mapping.get(letter, letter)
-                agg[method][metric].append(int(score))
+            if 'scores' in q:
+                for method, score in q['scores'].items():
+                    agg[method]['rating'].append(float(score))
+            else:
+                for opt, score in q.get('answers', {}).items():
+                    parts = opt.split(' ', 1)
+                    letter = parts[0]
+                    metric = parts[1] if len(parts) > 1 else opt
+                    method = mapping.get(letter, letter)
+                    agg[method][metric].append(float(score))
 
     def _avg(agg):
         result = {}
